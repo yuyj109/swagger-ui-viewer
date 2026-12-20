@@ -2,7 +2,7 @@ import SwaggerUI from 'swagger-ui-react';
 import 'swagger-ui-react/swagger-ui.css';
 import { useMemo, useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import './App.css';
 import mermaid from 'mermaid';
 
